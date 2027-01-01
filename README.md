@@ -34,7 +34,7 @@ Ripple is a community-driven platform where users share stories about meaningful
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 20.19+ on 20.x, 22.12+ on 22.x, or 24+
 - npm
 - A Supabase project ([create one free](https://supabase.com))
 
